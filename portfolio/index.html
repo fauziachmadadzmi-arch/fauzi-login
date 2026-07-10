@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fauzi Achmad Adzim — Portofolio</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Progress Bar -->
+  <div id="progressBar"></div>
+
+  <div class="noise-overlay"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo">FAUZI.A.A<span class="blink">_</span></a>
+      <nav class="nav-links" id="navLinks">
+        <button id="themeToggle" class="theme-btn">
+          🌙
+        </button>
+        <button class="burger">
+          ...
+        </button>
+        <a href="#about" data-nav="about">Tentang</a>
+        <a href="#education" data-nav="education">Pendidikan</a>
+        <a href="#experience" data-nav="experience">Pengalaman</a>
+        <a href="#projects" data-nav="projects">Proyek</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#certificates" data-nav="certificates">Sertifikat</a>
+        <a href="#contact" data-nav="contact">Kontak</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow mono"><span class="dot-pulse"></span> STATUS: SIAP KERJA · OPEN TO WORK</p>
+        <h1 class="hero-title">Fauzi Achmad<br><span class="stroke">Adzim</span></h1>
+        <p class="hero-role mono">&gt; <span id="typewriter"></span><span class="cursor">|</span></p>
+        <p class="hero-desc">Lulusan SMK Telkom Purwokerto jurusan Teknik Komputer dan Jaringan. Fokus di infrastruktur
+          jaringan, virtualisasi server, dan dukungan IT — dari survei lapangan sampai perawatan sistem.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+        </div>
+        <div class="hero-stack mono">
+          <span>CISCO PACKET TRACER</span>
+          <span>VMWARE</span>
+          <span>VIRTUALBOX</span>
+          <span>LINUX</span>
+          <span>MIKROTIK</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <svg id="netSvg" class="net-svg" viewBox="0 0 500 500" aria-hidden="true"></svg>
+        <div class="photo-frame">
+          <div class="frame-corner tl"></div>
+          <div class="frame-corner tr"></div>
+          <div class="frame-corner bl"></div>
+          <div class="frame-corner br"></div>
+          <img src="assets/profile.jpeg" alt="Foto Fauzi Achmad Adzim" class="hero-photo">
+          <div class="frame-tag mono"></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue mono" aria-label="Gulir ke bawah">SCROLL <span>↓</span></a>
+  </section>
+
+  <main>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-tag mono">// 01 — TENTANG SAYA</p>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h2 class="section-title">Mengenal saya lebih dekat</h2>
+            <p>Perkenalkan, saya <strong>Fauzi Achmad Adzim</strong>, lulusan baru dari SMK Telkom Purwokerto jurusan
+              Teknik Komputer dan Jaringan (TKJ) yang memiliki pemahaman dalam infrastruktur jaringan dan virtualisasi
+              server.</p>
+            <p>Saya memiliki pengalaman magang di <strong>PT Semartelco Sokaraja</strong> pada bidang survei microdemand
+              dan kegiatan aanwijzing, serta pernah berperan sebagai support IT di <strong>Universitas Amikom
+                Purwokerto</strong>. Saya terampil menggunakan Cisco Packet Tracer, VMware, dan VirtualBox, serta
+              menguasai sistem operasi Linux seperti Ubuntu dan Debian.</p>
+            <p>Saya merupakan pribadi yang disiplin, mampu bekerja sama dalam tim, dan memiliki motivasi tinggi untuk
+              terus berkembang di dunia profesional, khususnya di bidang teknologi informasi.</p>
+          </div>
+          <div class="about-facts reveal">
+            <div class="fact-panel">
+              <div class="fact-row"><span class="fact-label mono">LOKASI</span><span>Purwokerto, Jawa Tengah</span>
+              </div>
+              <div class="fact-row"><span class="fact-label mono">FOKUS</span><span>Jaringan &amp; IT Support</span>
+              </div>
+              <div class="fact-row"><span class="fact-label mono">OS</span><span>Ubuntu, Debian</span></div>
+              <div class="fact-row"><span class="fact-label mono">STATUS</span><span>Fresh Graduate</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section alt" id="education">
+      <div class="section-inner">
+        <p class="section-tag mono">// 02 — PENDIDIKAN</p>
+        <h2 class="section-title reveal">Riwayat pendidikan</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-year mono">2023 — 2026</p>
+              <h3>SMK Telkom Purwokerto</h3>
+              <p>Jurusan Teknik Komputer dan Jaringan (TKJ) — fokus infrastruktur jaringan, virtualisasi server, dan
+                administrasi sistem.</p>
+              <svg id="netSvg" class="net-svg" viewBox="0 0 500 500" aria-hidden="true"></svg>
+              <div class="photo-frame">
+                <div class="frame-corner tl"></div>
+                <div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div>
+                <div class="frame-corner br"></div>
+                <div class="cert-card reveal"><img src="assets/pendidikan.jpg" alt="Sertifikat 1" loading="lazy"></div>
+              </div>
+            </div>
+            <div class="timeline-item reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <p class="timeline-year mono">2020 — 2023</p>
+                <h3>MTs Ma'arif NU 1 Sumbang</h3>
+                <p>Pendidikan menengah pertama sebagai dasar sebelum melanjutkan ke jenjang kejuruan teknologi.</p>
+                <svg id="netSvg" class="net-svg" viewBox="0 0 500 500" aria-hidden="true"></svg>
+                <div class="photo-frame">
+                  <div class="frame-corner tl"></div>
+                  <div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div>
+                  <div class="frame-corner br"></div>
+                  <div class="cert-card reveal"><img src="assets/pendidikan 2.jpg" alt="Sertifikat 1" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="section-inner">
+        <p class="section-tag mono">// 03 — PENGALAMAN</p>
+        <h2 class="section-title reveal">Pengalaman kerja &amp; magang</h2>
+        <div class="exp-list">
+          <div class="exp-card reveal">
+            <div class="exp-head">
+              <h3>Teaching Factory — PT Semartelco, Sokaraja</h3>
+              <span class="exp-period mono">JUL — MAR 2025</span>
+            </div>
+            <p>Menjalani Teaching Factory selama dua bulan pada bagian survei microdemand dan kegiatan aanwijzing.
+              Melakukan survei dan analisis kebutuhan jaringan, membantu perencanaan instalasi jaringan fiber optik,
+              serta mengukur redaman dan panjang kabel menggunakan OTDR untuk memastikan kualitas jaringan sesuai
+              standar.</p>
+            <ul class="exp-tags">
+              <li>Survei Jaringan</li>
+              <li>Fiber Optik</li>
+              <li>OTDR</li>
+            </ul>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-head">
+              <h3>PKL — Universitas Amikom Purwokerto</h3>
+              <span class="exp-period mono">JUN — OKT 2025</span>
+            </div>
+            <p>Menyelesaikan program PKL di Unit Laboratorium, fokus pada pemeliharaan komputer laboratorium, instalasi
+              dan pembaruan sistem operasi, serta kloning sistem menggunakan Clonezilla. Membantu instalasi perangkat
+              lunak, inspeksi perangkat keras, dan troubleshooting koneksi LAN/Wi-Fi serta printer.</p>
+            <ul class="exp-tags">
+              <li>Maintenance PC</li>
+              <li>Clonezilla</li>
+              <li>Troubleshooting LAN/Wi-Fi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section alt" id="projects">
+      <div class="section-inner">
+        <p class="section-tag mono">// 04 — PROYEK</p>
+        <h2 class="section-title reveal">Dokumentasi kegiatan lapangan</h2>
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="project-img"><img src="assets/project1.jpg" alt="Survei Microdemand"></div>
+            <div class="project-body">
+              <p class="project-tag mono">TEACHING FACTORY</p>
+              <h3>Survei Microdemand</h3>
+              <p>Melakukan perizinan ke pihak desa dan pengecekan lokasi pelanggan untuk menganalisis kebutuhan
+                jaringan, menentukan titik pemasangan perangkat, serta memastikan rencana instalasi sesuai standar.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-img"><img src="assets/project2.jpg" alt="Kegiatan Aanwijzing"></div>
+            <div class="project-body">
+              <p class="project-tag mono">TEACHING FACTORY</p>
+              <h3>Kegiatan Aanwijzing</h3>
+              <p>Melakukan pengukuran panjang kabel dan redaman menggunakan OTDR, serta menyiapkan kebutuhan alat dan
+                material agar instalasi jaringan fiber optik berjalan lancar dan berkualitas.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-img"><img src="assets/project3.jpg.jpeg" alt="Maintenance & Cloning PC Lab"></div>
+            <div class="project-body">
+              <p class="project-tag mono">PKL AMIKOM</p>
+              <h3>Maintenance &amp; Cloning PC Lab</h3>
+              <p>Melakukan pemeliharaan rutin sarana &amp; prasarana laboratorium komputer, serta cloning sistem agar
+                satu unit CPU dapat dioperasikan oleh lebih dari satu pemakai sekaligus.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-img"><img src="assets/project4.jpg" alt="Maintenance Fasilitas Mahasiswa"></div>
+            <div class="project-body">
+              <p class="project-tag mono">PKL AMIKOM</p>
+              <h3>Maintenance Fasilitas Mahasiswa</h3>
+              <p>Melakukan upgrade &amp; troubleshooting hardware storage PC, serta maintenance sistem operasi dan
+                security update untuk layanan universitas kepada mahasiswa.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <p class="section-tag mono">// 05 — TOOLS &amp; SKILLS</p>
+        <h2 class="section-title reveal">Yang saya kuasai</h2>
+        <div class="skills-grid">
+          <div class="skill-panel reveal">
+            <h3 class="mono">TOOLS</h3>
+            <div class="chip-row">
+              <span class="chip">
+                <i class="fa-solid fa-network-wired"></i>
+                Cisco Packet Tracer
+              </span>
+              <span class="chip">
+                <i class="fa-brands fa-html5"></i>
+                HTML
+              </span>
+              <span class="chip">
+                <i class="fa-brands fa-css3-alt"></i>
+                CSS
+              </span>
+              <span class="chip">
+                <i class="fa-brands fa-js"></i>
+                JavaScript
+              </span>
+              <span class="chip">
+                <i class="fa-brands fa-linux"></i>
+                Linux
+              </span>
+              <span class="chip">
+                <i class="fa-solid fa-server"></i>
+                VMware
+              </span>
+              <span class="chip">
+                <i class="fa-solid fa-desktop"></i>
+                VirtualBox
+              </span>
+              <span class="chip">
+                <i class="fa-solid fa-wifi"></i>
+                Mikrotik
+              </span>
+              <span class="chip">Microsoft Office</span>
+              <span class="chip">Clonezilla</span>
+              <span class="chip">Desain &amp; Editing</span>
+            </div>
+          </div>
+
+          <head>
+            <meta charset="UTF-8">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+            <link rel="stylesheet" href="style.css">
+            <div class="skill-panel reveal">
+              <h3 class="mono">HARD SKILL</h3>
+              <div class="chip-row">
+                <span class="chip">Instalasi Windows &amp; Linux</span>
+                <span class="chip">Konfigurasi Jaringan Dasar</span>
+                <span class="chip">Konfigurasi Mikrotik</span>
+                <span class="chip">Troubleshooting Jaringan</span>
+                <span class="chip">Virtual Machine</span>
+                <span class="chip">Perawatan Jaringan</span>
+              </div>
+            </div>
+            <div class="skill-panel reveal">
+              <h3 class="mono">SOFT SKILL</h3>
+              <div class="chip-row">
+                <span class="chip">Kerja Sama Tim</span>
+                <span class="chip">Manajemen Waktu</span>
+                <span class="chip">Ketelitian Kerja</span>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section alt" id="certificates">
+      <div class="section-inner">
+        <p class="section-tag mono">// 06 — SERTIFIKAT</p>
+        <h2 class="section-title reveal">Sertifikat &amp; penghargaan</h2>
+        <div class="cert-grid">
+          <div class="cert-card reveal"><img src="assets/cert1.jpeg" alt="Sertifikat 1" loading="lazy"></div>
+          <div class="cert-card reveal"><img src="assets/cert2.jpeg" alt="Sertifikat 2" loading="lazy"></div>
+          <div class="cert-card reveal"><img src="assets/cert3.jpeg" alt="Sertifikat 3" loading="lazy"></div>
+          <div class="cert-card reveal"><img src="assets/cert4.jpeg" alt="Sertifikat 3" loading="lazy"></div>
+        </div>
+        <p class="cert-hint mono">Klik untuk memperbesar</p>
+      </div>
+    </section>
+
+    <!-- ============ CAREER GOAL ============ -->
+    <section class="section goal-section">
+      <div class="section-inner">
+        <p class="section-tag mono">// 07 — TUJUAN KARIR</p>
+        <blockquote class="goal-quote reveal">
+          "Saya memiliki impian untuk berkarir sebagai <span class="highlight">IT Support</span> dan <span
+            class="highlight">Software Engineer</span>. Saya ingin terus mengembangkan kemampuan di bidang jaringan
+          komputer, sistem operasi, dan troubleshooting, serta menambah pengalaman kerja agar siap bersaing di dunia
+          industri IT."
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <p class="section-tag mono">// 08 — KONTAK</p>
+        <h2 class="section-title reveal">Mari terhubung</h2>
+        <p class="contact-lead reveal">Terbuka untuk peluang magang, posisi entry-level, maupun kolaborasi proyek di
+          bidang jaringan dan IT support.</p>
+
+        <div class="contact-grid reveal">
+          <button class="contact-item" data-copy="fauziachmadadzmi@gmail.com">
+            <span class="contact-label mono">EMAIL</span>
+            <span class="contact-value">fauziachmadadzmi@gmail.com</span>
+            <span class="copy-tip mono">klik untuk salin</span>
+          </button>
+          <a class="contact-item" href="https://linkedin.com/in/fauzi-achmad" target="_blank" rel="noopener">
+            <span class="contact-label mono">LINKEDIN</span>
+            <span class="contact-value">linkedin.com/in/fauzi-achmad</span>
+            <span class="copy-tip mono">buka profil ↗</span>
+          </a>
+          <button class="contact-item" data-copy="0895416131605">
+            <span class="contact-label mono">PHONE</span>
+            <span class="contact-value">0895 4161 31605</span>
+            <span class="copy-tip mono">klik untuk salin</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="mono">© 2026 FAUZI ACHMAD ADZIM — DIBANGUN DENGAN HTML, CSS &amp; JS</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">✕</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <div class="toast" id="toast">Disalin ke clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
